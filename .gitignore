@@ -1,0 +1,4 @@
+# Database & OS
+*.db
+.DS_Store
+.env
